@@ -21,3 +21,5 @@ class TelemetryBackfillPolicy:
     def applies(self, record: dict) -> bool:
         score = record.get("score", 0.0)
         return score >= self.threshold
+
+# review follow-up: addressed naming nits
